@@ -1,0 +1,19 @@
+{
+  "name": "ZapVault",
+  "short_name": "ZapVault",
+  "description": "A practice wallet for a fictional economy. Zap Credits and ZVC have no cash value.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#100E19",
+  "theme_color": "#100E19",
+  "lang": "en",
+  "categories": ["finance", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
